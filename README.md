@@ -3,7 +3,14 @@
 **Wood supply chain management in C++**  
 Third-semester Data Structures and Algorithms project by **Mahnoor Ali Bahadar** and **Malayika Tahir**.
 
-[Source code](Final%20Code.cpp) · [Watch or download the silent walkthrough](LogAura-Menu-Walkthrough.mp4) · [Project poster](LogAura-Daylight.png)
+[Source code](Final%20Code.cpp) · [Download the walkthrough (MP4)](https://github.com/MahnoorHayat34/LogAura-DSA/raw/refs/heads/main/LogAura-Menu-Walkthrough.mp4) · [Project poster](LogAura-Daylight.png)
+
+## Watch the menu walkthrough
+
+
+
+https://github.com/user-attachments/assets/c160e88c-0db9-4b6a-b7f7-d773b7fac9ca
+
 
 LogAura is a console application for registering forests, tracking warehouse capacity, managing wood prices and scheduling deliveries. The project explores how the order in which data is stored affects the decisions a supply chain system makes.
 
